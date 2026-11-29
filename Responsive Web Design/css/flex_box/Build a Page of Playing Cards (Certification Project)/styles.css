@@ -60,10 +60,6 @@ h1,p {
     transform: rotate(180deg);
 }
 
-
-
-/* --- Professional 10-Card Layout --- */
-
 .middle.ten-card {
     display: flex;
     flex-direction: row;
@@ -80,12 +76,11 @@ h1,p {
     justify-content: space-evenly;
     height: 100%;
     width: 45%;
-    font-size: 14px; /* Perfectly scales the hearts to fit */
+    font-size: 14px;
     line-height: 1;
     align-items: center;
 }
 
-/* Real playing cards flip half of their pips upside down */
 .pip.upside-down {
     transform: rotate(180deg);
 }
