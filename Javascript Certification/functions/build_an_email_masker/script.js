@@ -8,10 +8,17 @@ function maskEmail(email) {
     return maskedUserName + domain;
 }
 
-console.log(maskEmail("apple.pie@example.com"));
-console.log(maskEmail("freecodecamp@example.com"));
-console.log(maskEmail("info@test.dev"));
-console.log(maskEmail("user@domain.org"));
+let email = "apple.pie@example.com";
+console.log(maskEmail(email));
+
+email = "freecodecamp@example.com";
+console.log(maskEmail(email));
+
+email = "info@test.dev";
+console.log(maskEmail(email));
+
+email = "user@domain.org"
+console.log(maskEmail(email));
 
 
 // Using .replace, not just .repeat, .indexOf, and .slice
