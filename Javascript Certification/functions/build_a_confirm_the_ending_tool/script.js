@@ -1,9 +1,17 @@
+
+// simplified version
+function confirmEnding(string1,string2) {
+    return string1.substring(string1.length - string2.length) === string2;
+}
+
+/*
 function confirmEnding(string1,string2) {
     if (string1.substring(string1.length - string2.length) === string2) {
         return true;
     } else
         return false;
 }
+ */
 
 
 
