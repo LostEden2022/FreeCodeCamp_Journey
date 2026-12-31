@@ -33,3 +33,32 @@ function removeLastLunch(array) {
 console.log(removeLastLunch([]));
 console.log(removeLastLunch(["Stew", "Soup", "Toast"]));
 console.log(removeLastLunch(["Sushi", "Pizza", "Noodles"]));
+
+function removeFirstLunch(array) {
+    if (array.length === 0) {
+        console.log("No lunches to remove.");
+        return array;
+    }
+    const firstLunchShift = array.shift();
+    console.log(`${firstLunchShift} removed from the start of the lunch menu.`);
+    return array;
+}
+
+//test
+console.log(removeFirstLunch([]));
+console.log(removeFirstLunch(["Salad", "Eggs", "Cheese"]));
+console.log(removeFirstLunch(["Sushi", "Pizza", "Burger"]));
+
+function getRandomLunch(array) {
+    if (array.length === 0) {
+        console.log("No lunches available.");
+        return array;
+    }
+    const randomIndex = Math.floor(array.length * Math.random());
+    console.log(`Randomly selected lunch: ${array[randomIndex]}`);
+    return array;
+}
+
+//test
+console.log(getRandomLunch([]));
+console.log(getRandomLunch(["Pasta", "Pizza", "Sushi", "Tacos"]));
