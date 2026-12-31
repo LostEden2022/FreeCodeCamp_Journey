@@ -20,13 +20,16 @@ console.log(addLunchToStart(lunches, "Sushi"));
 console.log(addLunchToStart(["Burger", "Sushi"], "Pizza"));
 
 function removeLastLunch(array) {
-    if (array === 0) {
+    if (array.length === 0) {
         console.log("No lunches to remove.");
+        return array;
     }
     const lastLunchPop = array.pop()
-    console.log(`${lastLunchPop} removed from the end of lunch menu.`);
+    console.log(`${lastLunchPop} removed from the end of the lunch menu.`);
     return array;
 }
 
 //test
+console.log(removeLastLunch([]));
 console.log(removeLastLunch(["Stew", "Soup", "Toast"]));
+console.log(removeLastLunch(["Sushi", "Pizza", "Noodles"]));
