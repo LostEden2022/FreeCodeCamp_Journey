@@ -62,3 +62,12 @@ function getRandomLunch(array) {
 //test
 console.log(getRandomLunch([]));
 console.log(getRandomLunch(["Pasta", "Pizza", "Sushi", "Tacos"]));
+
+function showLunchMenu(array) {
+    if (array.length === 0) {
+        console.log("The menu is empty.");
+        return array;
+    } else {
+        console.log(`Menu items: ${array}`);
+    }
+}
