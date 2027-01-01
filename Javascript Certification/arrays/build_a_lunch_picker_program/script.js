@@ -67,7 +67,13 @@ function showLunchMenu(array) {
     if (array.length === 0) {
         console.log("The menu is empty.");
         return array;
-    } else {
-        console.log(`Menu items: ${array}`);
     }
+    const menuItems = array.join(", ")
+    console.log(`Menu items: ${menuItems}`);
+    return array;
 }
+
+//test
+console.log(showLunchMenu([]));
+console.log(showLunchMenu(["Greens", "Corns", "Beans"]));
+console.log(showLunchMenu(["Pizza", "Burger", "Fries", "Salad"]));
